@@ -1,0 +1,2 @@
+## Descripción general
+# SimCalc es una herramienta diseñada para ayudar a los entusiastas del sim racing a calcular estrategias de carrera, gestionar neumáticos y optimizar el rendimiento en pista.Una idea original de skacontrol y que cuenta con la inestimable ayuda de kappy_Astur
