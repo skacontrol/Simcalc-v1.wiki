@@ -8,7 +8,8 @@
 tenemos en ésta sección tres opciones:
  - cargar: permite recuperar una estrategia guardada.
  - Guardar: permite guardar una estrategia(para un coche en un campeonato).
- - Salir:cierra la aplicación.
+ - Salir: cierra la aplicación.
+Al hacer clic tanto en cargar como en guardar se nos abrirá la carpeta data, si no es así es recomendable buscarla para poder tener los archivos localizados.
 
 ## Datos básicos
 
