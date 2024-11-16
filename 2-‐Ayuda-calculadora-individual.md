@@ -1,7 +1,14 @@
-1. Datos básicos
-2. Tipo de carrera
-3. Gestión de neumáticos
-4. Resultados
+1. Archivos
+2. Datos básicos
+3. Tipo de carrera
+4. Gestión de neumáticos
+5. Resultados
+
+## Archivos
+tenemos en ésta sección tres opciones:
+ - cargar: permite recuperar una estrategia guardada.
+ - Guardar: permite guardar una estrategia(para un coche en un campeonato).
+ - Salir:cierra la aplicación.
 
 ## Datos básicos
 
