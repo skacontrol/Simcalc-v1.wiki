@@ -22,7 +22,12 @@ Exit: closes the application.
 
  When you click on both load and save, the data folder will open, if not, it is advisable to look for it in order to have the files located.
 
+
 # Basic Data
+
+![image](https://github.com/user-attachments/assets/46ecacb4-9c8f-4e15-9fb8-2bc4e9f053f1)
+
+
 In this section we will indicate the total capacity in litres of the tank of the car we are using.
 
 After a few laps we will have the necessary information to put the average consumption per lap and the average lap time.
